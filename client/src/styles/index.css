@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-github-light-bg text-github-light-text font-sans;
+}
+
+.dark body {
+  @apply bg-github-dark-bg text-github-dark-text;
+}
+
+.github-card {
+  @apply bg-github-light-surface border border-github-light-border rounded-lg shadow-sm;
+}
+
+.dark .github-card {
+  @apply bg-github-dark-surface border-github-dark-border;
+}
+
+.github-button {
+  @apply bg-github-light-accent hover:bg-github-light-accentHover text-white px-4 py-2 rounded-md font-medium transition-colors;
+}
+
+.dark .github-button {
+  @apply bg-github-dark-accent hover:bg-github-dark-accentHover;
+}
+
+
