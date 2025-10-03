@@ -34,4 +34,12 @@ body {
   @apply bg-github-dark-accent hover:bg-github-dark-accentHover;
 }
 
+.github-button-secondary {
+  @apply bg-github-light-surface hover:bg-github-light-border text-github-light-text border border-github-light-border px-4 py-2 rounded-md font-medium transition-colors;
+}
+
+.dark .github-button-secondary {
+  @apply bg-github-dark-surface hover:bg-github-dark-border text-github-dark-text border-github-dark-border;
+}
+
 

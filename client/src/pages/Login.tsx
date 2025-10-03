@@ -15,6 +15,7 @@ export default function Login() {
     setError('');
     setIsLoading(true);
     try {
+      
       await login(email, password);
       navigate('/admin');
     } catch (err) {
